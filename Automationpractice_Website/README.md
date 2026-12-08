@@ -73,5 +73,5 @@ Maven is used for:
 
 - Dependency management
 - Project configuration
-- Build management
+- Build Management
 
